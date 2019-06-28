@@ -2,11 +2,7 @@
   ### Provides encapsulated configuration for All Modules, edit mfdsettings.config
   - filePath : Location where the CTS profile jpgs are located 
   - defaultConfig : Name of the default module to load, e.g. A-4E
-  - saveClips : If true then every cropped image is saved in the following format:
-    - File type: PNG
-    - Folder: The same location as the origin filename
-    - Filename: built as 
- X_{XOffsetStart}To{XOffsetFinish}Y_{YOffsetStart}To{YOffsetFinish}\_{Opacity}\_{ModuleName}\_{ConfigurationName}\_{Width}\_{Height}.png     
+ 
 ### DefaultConfigurations
 Here is where as many named configurations can be placed as you want associated with every module. Good examples are LMFD and RMFD. Any attributes that you do not specify in the named configuration will need to be defined in the modules configuration that matches the same name. The recommended configuration is to use the LMFD and RMFD to define the size (Width, Height) of all LMFD and RMFD images. You may also define the defaults for cropping LMFD and RMFD, the defaults for the current images are:
 
