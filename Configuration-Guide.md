@@ -72,10 +72,10 @@ The Sub Configuration attributes are just slightly different then the ones used 
 - xOffsetFinish : X coord for the offset to use for the finish of the horizontal cropping of an image
 - yOffsetStart : Y coord for the offset to use for the start of the vertical cropping of an image
 - yOffsetFinish : Y coord for the offset to use for the finish of the vertical cropping of an image
-- startX: Position relative to 0 in the X Axis of the Configuration image where the image starts 
-- endX : Position relative to 0 in the X Axis of the Configuration image where the image ends 
-- startY : Position relative to 0 in the Y Axis of the Configuration image where the image starts 
-- endY : Position relative to 0 in the Y Axis of the Configuration image where the image ends 
+- startX: Position relative to 0 in the X Axis of the Configuration display area where the image starts 
+- endX : Position relative to 0 in the X Axis of the Configuration display area where the image ends 
+- startY : Position relative to 0 in the Y Axis of the Configuration display area where the image starts 
+- endY : Position relative to 0 in the Y Axis of the Configuration display area where the image ends 
 
 ### Configuration Notes
 In the installation directory there is a file called MFD4CTS.exe.config. This file contains an entry like:
